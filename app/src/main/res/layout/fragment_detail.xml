@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface_soft">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Detail Penyewaan"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/brand_purple"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvNamaBarang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Barang: -"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvNamaPenyewa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Penyewa: -"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:id="@+id/tvTanggalPinjam"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tanggal pinjam: -"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/tvTanggalKembali"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tanggal kembali: -"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/tvBiayaSewa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Biaya sewa: -"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/tvDeposit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Deposit: -"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/tvKondisiAwal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kondisi awal: -"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Status: -"
+            android:textStyle="bold"
+            android:textColor="@color/brand_purple"
+            android:textSize="17sp"
+            android:layout_marginTop="12dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="18dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pengembalian Barang"
+            android:textStyle="bold"
+            android:textSize="19sp"/>
+
+        <Spinner
+            android:id="@+id/spKondisiKembali"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/etCatatanKembali"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Catatan kondisi barang saat kembali"
+            android:gravity="top"
+            android:minLines="3"
+            android:inputType="textMultiLine"/>
+
+        <Button
+            android:id="@+id/btnMarkReturned"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tandai Dikembalikan"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/tvKondisiKembali"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:visibility="gone"
+            android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.gearlog.ui.home.HomeFragment"
+        android:label="Katalog Gear">
+        <action
+            android:id="@+id/action_homeFragment_to_gearFormFragment"
+            app:destination="@id/gearFormFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_rentalListFragment"
+            app:destination="@id/rentalListFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_formFragment"
+            app:destination="@id/formFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/gearFormFragment"
+        android:name="com.example.gearlog.ui.form.GearFormFragment"
+        android:label="Tambah Barang" />
+
+    <fragment
+        android:id="@+id/rentalListFragment"
+        android:name="com.example.gearlog.ui.home.RentalListFragment"
+        android:label="Penyewaan">
+        <action
+            android:id="@+id/action_rentalListFragment_to_formFragment"
+            app:destination="@id/formFragment" />
+        <action
+            android:id="@+id/action_rentalListFragment_to_detailFragment"
+            app:destination="@id/detailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/formFragment"
+        android:name="com.example.gearlog.ui.form.RentalFormFragment"
+        android:label="Permintaan Penyewaan">
+        <argument
+            android:name="gearName"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="dailyRate"
+            app:argType="long"
+            android:defaultValue="0L" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.example.gearlog.ui.detail.RentalDetailFragment"
+        android:label="Detail Penyewaan">
+        <argument
+            android:name="rentalId"
+            app:argType="integer" />
+    </fragment>
+
+</navigation>

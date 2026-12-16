@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">GearLog</string>
+
+    <string-array name="return_conditions">
+        <item>Baik</item>
+        <item>Ada kerusakan</item>
+        <item>Perlu pemeriksaan</item>
+    </string-array>
+
+</resources>
