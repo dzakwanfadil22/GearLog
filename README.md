@@ -124,7 +124,7 @@ Kotlin, layout XML, View Binding, Navigation Component 2.4.2, ViewModel dan Live
 5. Untuk menguji pengingat: buat penyewaan dengan tanggal kembali yang sudah lewat, buka layar Penyewaan, lalu tekan **Uji Pengingat Background**. Notifikasi muncul sekitar 10 detik kemudian bila ada transaksi yang terlambat.
 6. Menjalankan test DAO dan Repository: `./gradlew connectedAndroidTest` (perlu emulator atau HP yang terhubung).
 
-APK debug: `app/build/outputs/apk/debug/app-debug.apk`
+APK debug: `app/build/outputs/apk/debug/UAS_MP_Kelompok3_APK`
 
 Repository: https://github.com/dzakwanfadil22/GearLog.git
 
