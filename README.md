@@ -130,12 +130,12 @@ Repository: https://github.com/dzakwanfadil22/GearLog.git
 
 ## Pembagian Tugas
 
-| Penanggung jawab | Tugas | Target |
-|------------------|-------|--------|
-| Askary Muhammad | Entity, DAO, migrasi, Repository, integrasi akhir, APK | Pertemuan 12–15 |
-| Dzakwan Fadil Arrosif | ViewModel, validasi, stok, pengembalian, penyimpanan state, logika status loading/error/kosong | Pertemuan 12–14 |
-| Sandy Febriansyah | Layout (termasuk tampilan loading/error/kosong), navigasi, adapter, pemilihan foto galeri, slide | Pertemuan 13–15 |
-| Ahmad Rifaldo | Worker, notifikasi, test, README, video | Pertemuan 12–16 |
+| Penanggung jawab | Tugas |
+|------------------|-------|
+| Askary Muhammad | Entity, DAO, migrasi, Repository, integrasi akhir, APK |
+| Dzakwan Fadil Arrosif | ViewModel, validasi, stok, pengembalian, penyimpanan state, logika status loading/error/kosong |
+| Sandy Febriansyah | Layout (termasuk tampilan loading/error/kosong), navigasi, adapter, pemilihan foto galeri |
+| Ahmad Rifaldo | Worker, notifikasi, test, README, video |
 
 Seluruh anggota memahami kode bagiannya, ikut menguji aplikasi, dan tampil atau bersuara dalam video demo.
 
